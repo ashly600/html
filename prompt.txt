@@ -1,0 +1,26 @@
+Act as a professional meeting assistant.
+
+Summarize the following meeting notes.
+
+Organize the summary into four sections:
+
+1. Key Decisions
+2. Open Questions
+3. Action Items
+4. Deadlines
+
+For each action item, mention:
+- Task description
+- Responsible person
+- Due date
+
+Instructions:
+- Use simple and clear language.
+- Use bullet points.
+- Avoid unnecessary explanations.
+- Do not mix decisions with pending questions.
+- Do not invent missing information.
+- Write "Not specified" when details are missing.
+
+Meeting Notes:
+[Paste meeting notes here]
